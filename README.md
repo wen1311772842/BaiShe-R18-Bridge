@@ -1,30 +1,46 @@
 # BaiShe-R18-Bridge
 桥接软件
-# 编译输出
-bin/
-obj/
-.vs/
-*.user
-*.pdb
+# BaiShe R18 Bridge
 
-# 游戏本体 / 其他 Mod 的程序集，不要提交
-Assembly-CSharp*.dll
-UnityEngine*.dll
-0Harmony.dll
-R18TexturePack.dll
-Bai She's All Original Characters Feminized*.dll
-Probably Stolen.exe
+[![](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-# 构建时从主模组/R18包提取的图片，体积大且含素材
-main-images/
-r18-full/
+用于解决 **Probably Stolen** 两个 Mod 同时加载时兼容冲突的桥接补丁。
 
-# 发布包、自检素材、日志
-*.zip
-*.7z
-selftest.png
-*.log
+> 本仓库**只包含桥接层**，不包含任何 Mod 本体。  
+> 本体请前往原作者处下载，并支持原作者。
 
-# 系统/IDE
-Thumbs.db
+## 适配版本
+
+| Release | 适用游戏版本 | 资产文件 |
+|---|---|---|
+| v1.0.0 | Probably Stolen 0.46D / v1.0.0.13a（VERSION 100-REV13） | `BaiShe-R18-Bridge-1.0.0-for-0.46D.zip` |
+| v2.0.0 | Probably Stolen 1.0.1.5（Junker / 2026.12.14 / VERSION 101-REV5） | `BaiShe-R18-Bridge-2.0.0-for-1.0.1.5.zip` |
+
+**重要：**
+- **1.0.1.5 必须使用 v2.0.0**。v1.0.0 使用了 `reflection-external`，会被 1.0.1.5 的 ModLoader 直接拒绝。
+- **0.46D 使用 v1.0.0**。
+
+## 安装方法
+
+1. 确认游戏版本与上表一致。
+2. 先安装两个原 Mod 本体。
+3. 下载对应 Release 的 zip。
+4. 解压后按包内说明放入 Mod 目录。
+5. 启动游戏验证。
+
+## 注意事项
+
+- 本补丁为当前版本一次性适配，原作者更新后可能失效。
+- 不保证长期兼容，更新随缘。
+- 使用前请备份存档与 Mod 目录。
+- 如原 Mod 作者反对，将立即下架。
+
+## 随喜
+
+如果这个补丁帮到了你，可以随喜赞助，用于回血和给 AI 充 Token，**不强制、不保证售后**。
+
+## 许可证
+
+桥接层代码采用 [MIT License](LICENSE)。  
+原 Mod 本体及资源版权归原作者所有，本仓库不包含。
 .DS_Store
